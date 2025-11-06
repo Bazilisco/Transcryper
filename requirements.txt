@@ -1,0 +1,7 @@
+openai-whisper
+pytube
+yt-dlp
+torch
+tqdm
+ffmpeg-python
+numpy

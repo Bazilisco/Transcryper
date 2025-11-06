@@ -1,0 +1,58 @@
+# ====== AMBIENTE PYTHON ======
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ====== LOGS E BACKUPS ======
+*.log
+*.bak
+*.tmp
+*.swp
+
+# ====== COMPILAÇÃO / BUILD ======
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+# ====== DEPENDÊNCIAS E BINÁRIOS PESADOS ======
+*.dll
+*.exe
+*.so
+*.dylib
+
+# ====== ARQUIVOS DE MÍDIA (grandes) ======
+*.mp3
+*.wav
+*.mp4
+*.webm
+*.avi
+*.mov
+*.flac
+
+# ====== ARQUIVOS DE SAÍDA DE TRANSCRIÇÃO ======
+transcricao_*.txt
+
+# ====== ARQUIVOS COMPRIMIDOS ======
+*.zip
+*.tar
+*.gz
+*.7z
+
+# ====== ARQUIVOS TEMPORÁRIOS DO SISTEMA ======
+.DS_Store
+Thumbs.db
+
+# ====== IDEs / EDITORES ======
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ====== OUTROS ======
+# Evita incluir binários do ffmpeg
+ffmpeg/
